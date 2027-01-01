@@ -2,6 +2,11 @@
 
 AS-Tales là một dự án game **2D top-down shooter** được phát triển bằng Unity. Người chơi di chuyển qua nhiều màn chơi, chiến đấu với các loại kẻ địch, sử dụng vũ khí và vật phẩm hỗ trợ để hoàn thành stage.
 
+## Repository
+
+- Repository chính: [Hungnn1904/Gamin1](https://github.com/Hungnn1904/Gamin1)
+- Repository dự án: [Trannaaanhh/AS-Tales](https://github.com/Trannaaanhh/AS-Tales)
+
 ## Nội dung chính
 
 - Di chuyển 8 hướng với animation
@@ -27,7 +32,7 @@ AS-Tales là một dự án game **2D top-down shooter** được phát triển 
 2. Clone repository:
 
    ```bash
-   git clone https://github.com/Trannaaanhh/AS-Tales.git
+   git clone https://github.com/Hungnn1904/Gamin1.git
    ```
 
 3. Mở Unity Hub, chọn **Add project from disk**.
